@@ -27,14 +27,23 @@ Por eso **la copia de seguridad depende de ti**: si pierdes el móvil o borras l
 
 ## Primeros pasos
 
-1. Pulsa **Empezar desde cero**. «Cargar mi presupuesto» es para quien ya tiene un archivo preparado para Balance.
-2. En **Más → Cuentas**, crea tus cuentas y pon el saldo que ves hoy en el banco.
-3. En **Mi mes → Ingresos y sueldo**, añade tu empleo.
-4. En **Mi mes**, pulsa **Añadir recibo** para cada uno: alquiler o hipoteca, luz, seguros, suscripciones.
-5. En **Plan**, pulsa **Nuevo presupuesto** y pon cuánto quieres gastar al mes en el día a día. Inicio te dirá cuánto puedes gastar hoy.
-6. En **Más → Ajustes → Hacer copia**, elige una contraseña y guarda el archivo en iCloud Drive, Google Drive o donde prefieras.
+Pulsa **Prepararlo paso a paso**. Te pregunta por las personas de casa, las cuentas, los ingresos, los recibos, el gasto diario y los objetivos. Puedes saltarte cualquier paso y seguir otro día.
 
-Para apuntar un gasto, pulsa **+**. Cuando cobres o se pague un recibo, márcalo con **✓** en **Mi mes**. En Inicio, toca una fila de la tabla para ver qué movimientos la forman y cuáles se han quedado fuera. También puedes importar el extracto de tu banco en CSV o Excel desde **Movimientos**.
+- **Ver un ejemplo con datos inventados** enseña la app llena, sin mezclarla con tus datos.
+- **Empezar desde cero** abre la app vacía.
+- **Cargar mi presupuesto** es para quien ya tiene un archivo preparado para Balance.
+
+Después haz tu primera copia en **Más → Ajustes → Hacer copia** y guárdala en iCloud Drive, Google Drive o donde prefieras.
+
+## Cómo está organizada
+
+- **Inicio**: cuánto puedes gastar hoy, a qué ritmo vas y qué toca hacer.
+- **Actividad**: movimientos, cuentas, transferencias e importación del extracto en CSV o Excel.
+- **Plan**: el mes, presupuestos, ingresos, recibos, fondos, objetivos y proyectos.
+- **Futuro**: previsión por meses o por año, plan anual, calendario y escenarios.
+- **Más**: informes, patrones, deudas, patrimonio, guías, cierre del mes y ajustes.
+
+Para apuntar un gasto, pulsa **+**, escribe el importe, elige la categoría y guarda. Cuando cobres o se pague un recibo, márcalo con **✓** en **Plan → Mi mes**. El ojo de Inicio oculta los importes.
 
 ## Copias
 
@@ -45,10 +54,11 @@ Para apuntar un gasto, pulsa **+**. Cuando cobres o se pague un recibo, márcalo
 
 ## Qué borra tus datos
 
-Eliminar el icono, borrar los datos de la web en el navegador o perder el móvil. Actualizar la app no los borra: cuando haya una versión nueva aparecerá **Actualizar**.
+Eliminar el icono, borrar los datos de la web en el navegador o perder el móvil. Actualizar la app no los borra: cuando haya una versión nueva aparecerá **Actualizar**. La versión instalada se ve en **Ajustes**.
 
 ## Límites
 
+- No tiene widgets propios: en **Ajustes → Widgets** se explica cómo ver el resumen con Scriptable, una app gratuita para iPhone.
 - No envía notificaciones con la app cerrada.
 - No tiene bloqueo propio: la protege el código del móvil.
 - Las previsiones y las guías son orientativas, no asesoramiento financiero.
