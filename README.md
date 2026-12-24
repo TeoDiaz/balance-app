@@ -1,6 +1,6 @@
 # Balance
 
-App gratuita para llevar las cuentas de casa desde el móvil: gastos, ingresos, presupuesto, previsión, fondos, deudas y patrones de gasto. También incluye guías cortas de finanzas.
+App gratuita para llevar las cuentas de casa desde el móvil: gastos, ingresos, presupuesto, previsión, fondos, deudas y patrones de gasto. Cada semana te propone un repaso de dos minutos y cada mes, un resumen. También incluye guías cortas de finanzas.
 
 **Ábrela aquí: <https://teodiaz.github.io/balance-app/>**
 
@@ -29,12 +29,12 @@ Por eso **la copia de seguridad depende de ti**: si pierdes el móvil o borras l
 
 1. Pulsa **Empezar desde cero**. «Cargar mi presupuesto» es para quien ya tiene un archivo preparado para Balance.
 2. En **Más → Cuentas**, crea tus cuentas y pon el saldo que ves hoy en el banco.
-3. En **Más → Ingresos y sueldo**, añade tu empleo.
-4. En **Plan → Recurrentes**, añade tus recibos: alquiler o hipoteca, luz, seguros, suscripciones.
+3. En **Mi mes → Ingresos y sueldo**, añade tu empleo.
+4. En **Mi mes**, pulsa **Añadir recibo** para cada uno: alquiler o hipoteca, luz, seguros, suscripciones.
 5. En **Plan**, pulsa **Nuevo presupuesto** y pon cuánto quieres gastar al mes en el día a día. Inicio te dirá cuánto puedes gastar hoy.
 6. En **Más → Ajustes → Hacer copia**, elige una contraseña y guarda el archivo en iCloud Drive, Google Drive o donde prefieras.
 
-Para apuntar un gasto, pulsa **+**. También puedes importar el extracto de tu banco en CSV o Excel desde **Movimientos**.
+Para apuntar un gasto, pulsa **+**. Cuando cobres o se pague un recibo, márcalo con **✓** en **Mi mes**. En Inicio, toca una fila de la tabla para ver qué movimientos la forman y cuáles se han quedado fuera. También puedes importar el extracto de tu banco en CSV o Excel desde **Movimientos**.
 
 ## Copias
 
