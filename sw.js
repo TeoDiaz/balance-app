@@ -1,6 +1,6 @@
 // La compilación sustituye VERSION y FILES. Toda la app se guarda en el móvil: después no hace falta red.
-const VERSION = "793629c41ccf";
-const FILES = ["./","./assets/hanken-grotesk-cyrillic-ext-wght-normal-D_UHSL_T.woff2","./assets/hanken-grotesk-latin-ext-wght-normal-Dg-wlmqe.woff2","./assets/hanken-grotesk-latin-wght-normal-CaVRRdDk.woff2","./assets/hanken-grotesk-vietnamese-wght-normal-CHiFlh_0.woff2","./assets/index-BjUbq7zS.css","./assets/index-D2qypHHt.js","./assets/sql-wasm-browser-Bu87Kycj.wasm","./icons/192.png","./icons/512.png","./icons/apple.png","./icons/maskable.png","./manifest.webmanifest","./tema.js"];
+const VERSION = "b2b9fe3ad64b";
+const FILES = ["./","./assets/hanken-grotesk-cyrillic-ext-wght-normal-D_UHSL_T.woff2","./assets/hanken-grotesk-latin-ext-wght-normal-Dg-wlmqe.woff2","./assets/hanken-grotesk-latin-wght-normal-CaVRRdDk.woff2","./assets/hanken-grotesk-vietnamese-wght-normal-CHiFlh_0.woff2","./assets/index-BQmjZetu.js","./assets/index-BjUbq7zS.css","./assets/sql-wasm-browser-Bu87Kycj.wasm","./icons/192.png","./icons/512.png","./icons/apple.png","./icons/maskable.png","./manifest.webmanifest","./tema.js"];
 const CACHE = `balance-${VERSION}`;
 
 self.addEventListener("install", (event) => {
