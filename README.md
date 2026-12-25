@@ -27,7 +27,7 @@ Por eso **la copia de seguridad depende de ti**: si pierdes el móvil o borras l
 
 ## Primeros pasos
 
-Pulsa **Prepararlo paso a paso**. Te pregunta por las personas de casa, las cuentas, los ingresos, los recibos, el gasto diario y los objetivos. Puedes saltarte cualquier paso y seguir otro día.
+Pulsa **Prepararlo paso a paso**. Primero verás lo básico en cuatro tarjetas, que puedes saltar. Después te pregunta por las personas de casa, las cuentas, los ingresos, los recibos, el gasto diario y los objetivos. Puedes saltarte cualquier paso y seguir otro día.
 
 - **Ver un ejemplo con datos inventados** enseña la app llena, sin mezclarla con tus datos.
 - **Empezar desde cero** abre la app vacía.
@@ -37,13 +37,15 @@ Después haz tu primera copia en **Más → Ajustes → Hacer copia** y guárdal
 
 ## Cómo está organizada
 
-- **Inicio**: cuánto puedes gastar hoy, a qué ritmo vas y qué toca hacer.
+- **Inicio**: cuánto puedes gastar hoy, a qué ritmo vas, a dónde va tu dinero y qué toca hacer.
 - **Actividad**: movimientos, revisión, cuentas, transferencias, extractos (CSV, Excel, OFX, QIF y PDF), reglas, cobros pendientes y reparto de gastos.
 - **Plan**: el mes, presupuestos, ingresos, nóminas, fiscalidad, recibos, fondos, objetivos, seguimientos y proyectos.
 - **Futuro**: previsión, liquidez por cuenta, plan anual, calendario, escenarios, hipotecas y deudas, y largo plazo.
 - **Más**: preguntas a tus datos, informes, patrones, patrimonio, inversiones, guías y ajustes.
 
 Para apuntar un gasto, pulsa **+**, escribe el importe, elige la categoría y guarda. Cuando cobres o se pague un recibo, márcalo con **✓** en **Plan → Mi mes**. El ojo de Inicio oculta los importes.
+
+La primera vez que entras en una pantalla, una nota explica para qué sirve. Se cierra con **Entendido**. Todas están reunidas en **Más → Cómo funciona**.
 
 ## Copias
 
