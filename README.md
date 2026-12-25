@@ -1,18 +1,20 @@
 # Balance
 
-App gratuita para llevar las cuentas de casa desde el móvil: gastos, ingresos, presupuesto, previsión, fondos, deudas y patrones de gasto. Cada semana te propone un repaso de dos minutos y cada mes, un resumen. También incluye guías cortas de finanzas.
+App gratuita para llevar las cuentas de casa desde el móvil: gastos, ingresos, presupuesto, previsión, fondos, deudas y patrones de gasto. Cada semana te propone un repaso de dos minutos y cada mes, un resumen. También incluye lecciones cortas de finanzas y, si quieres, un compañero que te propone un repaso de un minuto al día.
 
 **Ábrela aquí: <https://teodiaz.github.io/balance-app/>**
 
 No hace falta registrarse. Funciona sin conexión, en español, con euros y hora de Madrid.
 
-| Cuánto puedes gastar | A dónde va tu dinero | Tus nóminas | Hipotecas y deudas |
-| :---: | :---: | :---: | :---: |
-| <img src="capturas/inicio.png" width="200" alt="Inicio: lo que puedes gastar hoy y el ritmo del mes"> | <img src="capturas/reparto.png" width="200" alt="Reparto del dinero del mes por partidas"> | <img src="capturas/nominas.png" width="200" alt="Neto, IRPF y Seguridad Social de cada nómina"> | <img src="capturas/deudas.png" width="200" alt="Capital pendiente y cuota de cada deuda"> |
+| Cuánto puedes gastar | A dónde va tu dinero | Tus nóminas | Hipotecas y deudas | Tu compañero |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="capturas/inicio.png" width="200" alt="Inicio: lo que puedes gastar hoy y el ritmo del mes"> | <img src="capturas/reparto.png" width="200" alt="Reparto del dinero del mes por partidas"> | <img src="capturas/nominas.png" width="200" alt="Neto, IRPF y Seguridad Social de cada nómina"> | <img src="capturas/deudas.png" width="200" alt="Capital pendiente y cuota de cada deuda"> | <img src="capturas/companero.png" width="200" alt="Shelly la tortuga, con su nivel y sus retos"> |
 
 Las capturas son del ejemplo que trae la app, con datos inventados.
 
 ## Dónde están tus datos
+
+Resumen en la [página de privacidad](https://teodiaz.github.io/balance-app/privacidad.html).
 
 Solo en tu dispositivo. La app no tiene servidor, no envía tus datos a nadie y no se conecta a tu banco. GitHub solo entrega los archivos del programa.
 

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Privacidad en Balance</title>
+    <script src="./tema.js"></script>
+    <style>
+      :root { color-scheme: light; --bg: #f0f5f2; --ink: #16241e; --muted: #4c5f56; --link: #075a43; }
+      :root[data-theme="dark"] { color-scheme: dark; --bg: #0f1613; --ink: #e8f0ec; --muted: #a9bab1; --link: #7fd1b0; }
+      body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.6 system-ui, sans-serif; }
+      main { max-width: 38rem; margin: 0 auto; padding: calc(1.25rem + env(safe-area-inset-top)) 1.25rem calc(3rem + env(safe-area-inset-bottom)); }
+      h1 { font-size: 2rem; line-height: 1.15; letter-spacing: -0.03em; margin: 1.5rem 0 0.75rem; }
+      h2 { font-size: 1.25rem; line-height: 1.3; margin: 2rem 0 0.5rem; }
+      p, ul { margin: 0 0 0.75rem; }
+      ul { padding-left: 1.25rem; }
+      a { color: var(--link); font-weight: 600; }
+      .back { display: inline-block; padding: 0.75rem 0; }
+      .muted { color: var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="back" href="./index.html">Volver a Balance</a>
+      <h1>Privacidad</h1>
+      <p>Balance no recoge datos. Lo que apuntas se guarda en tu dispositivo y nadie más lo recibe, tampoco quien ha hecho la app.</p>
+      <h2>Qué se guarda y dónde</h2>
+      <p>Movimientos, cuentas, presupuestos, nóminas, deudas, justificantes, ajustes y el progreso de tu compañero. Todo queda en el almacenamiento de la app, dentro del dispositivo.</p>
+      <p>Las nóminas, los extractos y los tickets se leen en el propio dispositivo. No se suben a ningún sitio.</p>
+      <h2>Qué no hay</h2>
+      <ul>
+        <li>Cuentas de usuario ni registro.</li>
+        <li>Publicidad, analítica ni seguimiento.</li>
+        <li>Conexión con bancos.</li>
+        <li>Servicios de inteligencia artificial externos.</li>
+      </ul>
+      <h2>Cuándo sale algo del dispositivo</h2>
+      <p>Solo cuando tú lo sacas:</p>
+      <ul>
+        <li>Una copia de seguridad, cifrada con tu contraseña. Va donde elijas guardarla. Si pierdes la contraseña, no se puede recuperar.</li>
+        <li>Una exportación en Excel, CSV o JSON. Estos archivos no van cifrados.</li>
+        <li>Una imagen de tu resumen. No lleva importes salvo que los incluyas.</li>
+        <li>El resumen para un widget, si lo envías a Scriptable. Se queda en el mismo iPhone.</li>
+      </ul>
+      <p>La copia de seguridad del propio dispositivo, por ejemplo la de iCloud, puede incluir los datos de la app. La gestionas en los ajustes del dispositivo.</p>
+      <h2>La versión web</h2>
+      <p>La página se descarga de GitHub Pages. Como cualquier servidor web, GitHub ve tu dirección IP al descargarla y al buscar versiones nuevas. No ve nada de lo que apuntas. <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">Privacidad de GitHub</a>.</p>
+      <h2>Permisos en la app para iPhone</h2>
+      <ul>
+        <li>Cámara: para adjuntar la foto de un ticket.</li>
+        <li>Face ID: para tapar la app hasta que te identificas. Balance no accede a tu cara; solo recibe si iOS te ha reconocido.</li>
+        <li>Notificaciones: los recordatorios los programa el iPhone. No pasan por ningún servidor.</li>
+      </ul>
+      <p>Los tres son opcionales.</p>
+      <h2>Borrarlo todo</h2>
+      <p>Al borrar la app, o los datos del sitio en el navegador, se borra todo. Las copias que hayas guardado fuera las borras tú.</p>
+      <h2>Menores</h2>
+      <p>Balance es una app de finanzas domésticas para adultos. No está dirigida a menores.</p>
+      <h2>Licencias</h2>
+      <p>Balance usa <a href="./licencias.html">proyectos de código abierto</a>.</p>
+      <p class="muted">Última revisión: 25 de diciembre de 2026.</p>
+    </main>
+  </body>
+</html>
