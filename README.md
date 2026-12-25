@@ -38,10 +38,10 @@ Después haz tu primera copia en **Más → Ajustes → Hacer copia** y guárdal
 ## Cómo está organizada
 
 - **Inicio**: cuánto puedes gastar hoy, a qué ritmo vas y qué toca hacer.
-- **Actividad**: movimientos, cuentas, transferencias e importación del extracto en CSV o Excel.
-- **Plan**: el mes, presupuestos, ingresos, recibos, fondos, objetivos y proyectos.
-- **Futuro**: previsión por meses o por año, plan anual, calendario y escenarios.
-- **Más**: informes, patrones, deudas, patrimonio, guías, cierre del mes y ajustes.
+- **Actividad**: movimientos, revisión, cuentas, transferencias, extractos (CSV, Excel, OFX, QIF y PDF), reglas, cobros pendientes y reparto de gastos.
+- **Plan**: el mes, presupuestos, ingresos, nóminas, fiscalidad, recibos, fondos, objetivos, seguimientos y proyectos.
+- **Futuro**: previsión, liquidez por cuenta, plan anual, calendario, escenarios, hipotecas y deudas, y largo plazo.
+- **Más**: preguntas a tus datos, informes, patrones, patrimonio, inversiones, guías y ajustes.
 
 Para apuntar un gasto, pulsa **+**, escribe el importe, elige la categoría y guarda. Cuando cobres o se pague un recibo, márcalo con **✓** en **Plan → Mi mes**. El ojo de Inicio oculta los importes.
 
@@ -61,7 +61,9 @@ Eliminar el icono, borrar los datos de la web en el navegador o perder el móvil
 - No tiene widgets propios: en **Ajustes → Widgets** se explica cómo ver el resumen con Scriptable, una app gratuita para iPhone.
 - No envía notificaciones con la app cerrada.
 - No tiene bloqueo propio: la protege el código del móvil.
-- Las previsiones y las guías son orientativas, no asesoramiento financiero.
+- Los tickets, nóminas y extractos se leen dentro del móvil, y pueden leerse mal: revisa antes de guardar.
+- La previsión de la renta solo cubre la Comunidad de Madrid, sin deducciones autonómicas.
+- Las previsiones, los cálculos fiscales y las guías son orientativos, no asesoramiento.
 - Es un proyecto personal, sin garantía ni soporte.
 
 Este repositorio solo contiene la app compilada.
