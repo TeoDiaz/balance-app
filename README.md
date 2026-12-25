@@ -45,7 +45,7 @@ Después haz tu primera copia en **Más → Ajustes → Hacer copia** y guárdal
 
 ## Cómo está organizada
 
-- **Inicio**: cuánto puedes gastar hoy, a qué ritmo vas, a dónde va tu dinero y qué toca hacer.
+- **Inicio**: cuánto puedes gastar esta semana, a qué ritmo vas, a dónde va tu dinero y qué toca hacer.
 - **Actividad**: movimientos, revisión, cuentas, transferencias, extractos (CSV, Excel, OFX, QIF y PDF), reglas, cobros pendientes y reparto de gastos.
 - **Plan**: el mes, presupuestos, ingresos, nóminas, fiscalidad, recibos, fondos, objetivos, seguimientos y proyectos.
 - **Futuro**: previsión, liquidez por cuenta, plan anual, calendario, escenarios, hipotecas y deudas, y largo plazo.
