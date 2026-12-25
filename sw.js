@@ -1,6 +1,6 @@
 // La compilación sustituye VERSION y FILES. Toda la app se guarda en el móvil: después no hace falta red.
-const VERSION = "9aa88bf05a03";
-const FILES = ["./","./assets/hanken-grotesk-cyrillic-ext-wght-normal-D_UHSL_T.woff2","./assets/hanken-grotesk-latin-ext-wght-normal-Dg-wlmqe.woff2","./assets/hanken-grotesk-latin-wght-normal-CaVRRdDk.woff2","./assets/hanken-grotesk-vietnamese-wght-normal-CHiFlh_0.woff2","./assets/index-18GxixPO.js","./assets/index-CoGYj71X.css","./assets/pdf-Dtn7RWci.js","./assets/pdf.worker.min-B5Yc7dP4.mjs","./assets/sql-wasm-browser-Bu87Kycj.wasm","./assets/src-Ck5h3f9c.js","./icons/192.png","./icons/512.png","./icons/apple.png","./icons/maskable.png","./manifest.webmanifest","./tema.js","./widget/balance.js"];
+const VERSION = "a2d734592821";
+const FILES = ["./","./assets/hanken-grotesk-cyrillic-ext-wght-normal-D_UHSL_T.woff2","./assets/hanken-grotesk-latin-ext-wght-normal-Dg-wlmqe.woff2","./assets/hanken-grotesk-latin-wght-normal-CaVRRdDk.woff2","./assets/hanken-grotesk-vietnamese-wght-normal-CHiFlh_0.woff2","./assets/index-CoGYj71X.css","./assets/index-nutnFW5H.js","./assets/pdf-Dtn7RWci.js","./assets/pdf.worker.min-B5Yc7dP4.mjs","./assets/sql-wasm-browser-Bu87Kycj.wasm","./assets/src-3onoDCdq.js","./icons/192.png","./icons/512.png","./icons/apple.png","./icons/maskable.png","./manifest.webmanifest","./tema.js","./widget/balance.js"];
 const CACHE = `balance-${VERSION}`;
 // El lector no cambia con cada versión de la app: se conserva hasta que cambia él.
 const READER = "lector-7.0.0-6.5.438";
