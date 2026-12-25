@@ -6,6 +6,12 @@ App gratuita para llevar las cuentas de casa desde el móvil: gastos, ingresos, 
 
 No hace falta registrarse. Funciona sin conexión, en español, con euros y hora de Madrid.
 
+| Cuánto puedes gastar | A dónde va tu dinero | Tus nóminas | Hipotecas y deudas |
+| :---: | :---: | :---: | :---: |
+| <img src="capturas/inicio.png" width="200" alt="Inicio: lo que puedes gastar hoy y el ritmo del mes"> | <img src="capturas/reparto.png" width="200" alt="Reparto del dinero del mes por partidas"> | <img src="capturas/nominas.png" width="200" alt="Neto, IRPF y Seguridad Social de cada nómina"> | <img src="capturas/deudas.png" width="200" alt="Capital pendiente y cuota de cada deuda"> |
+
+Las capturas son del ejemplo que trae la app, con datos inventados.
+
 ## Dónde están tus datos
 
 Solo en tu dispositivo. La app no tiene servidor, no envía tus datos a nadie y no se conecta a tu banco. GitHub solo entrega los archivos del programa.
@@ -44,6 +50,10 @@ Después haz tu primera copia en **Más → Ajustes → Hacer copia** y guárdal
 - **Más**: preguntas a tus datos, informes, patrones, patrimonio, inversiones, guías y ajustes.
 
 Para apuntar un gasto, pulsa **+**, escribe el importe, elige la categoría y guarda. Cuando cobres o se pague un recibo, márcalo con **✓** en **Plan → Mi mes**. El ojo de Inicio oculta los importes.
+
+Si cobras antes de tiempo, asigna el cobro al mes que le corresponde: ese dinero no saldrá como disponible hasta que el mes empiece. Lo que tengas en cuentas de tipo ahorro tampoco cuenta como dinero para gastar.
+
+Para leer una nómina, usa el PDF original si lo tienes. También sirve una foto o una captura con la hoja entera.
 
 La primera vez que entras en una pantalla, una nota explica para qué sirve. Se cierra con **Entendido**. Todas están reunidas en **Más → Cómo funciona**.
 
