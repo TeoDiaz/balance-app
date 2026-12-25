@@ -51,6 +51,8 @@ Después haz tu primera copia en **Más → Ajustes → Hacer copia** y guárdal
 
 Para apuntar un gasto, pulsa **+**, escribe el importe, elige la categoría y guarda. Cuando cobres o se pague un recibo, márcalo con **✓** en **Plan → Mi mes**. El ojo de Inicio oculta los importes.
 
+Puedes empezar cualquier día: pon el saldo de hoy y apunta después lo que ya ha pasado este mes, con su fecha. El saldo no cambia, y verás cómo va el mes. Con **Y otro** se apuntan varios seguidos.
+
 Si cobras antes de tiempo, asigna el cobro al mes que le corresponde: ese dinero no saldrá como disponible hasta que el mes empiece. Lo que tengas en cuentas de tipo ahorro tampoco cuenta como dinero para gastar.
 
 Para leer una nómina, usa el PDF original si lo tienes. También sirve una foto o una captura con la hoja entera.
