@@ -8,7 +8,7 @@ No hace falta registrarse. Funciona sin conexión, en español, con euros y hora
 
 | Cuánto puedes gastar | A dónde va tu dinero | Tus nóminas | Hipotecas y deudas | Tu compañero |
 | :---: | :---: | :---: | :---: | :---: |
-| <img src="capturas/inicio.png" width="200" alt="Inicio: lo que puedes gastar hoy y el ritmo del mes"> | <img src="capturas/reparto.png" width="200" alt="Reparto del dinero del mes por partidas"> | <img src="capturas/nominas.png" width="200" alt="Neto, IRPF y Seguridad Social de cada nómina"> | <img src="capturas/deudas.png" width="200" alt="Capital pendiente y cuota de cada deuda"> | <img src="capturas/companero.png" width="200" alt="Shelly la tortuga, con su nivel y sus retos"> |
+| <img src="capturas/inicio.png" width="200" alt="Inicio: lo que puedes gastar hoy y el ritmo del mes"> | <img src="capturas/reparto.png" width="200" alt="Reparto del dinero del mes por partidas"> | <img src="capturas/nominas.png" width="200" alt="Neto, IRPF y Seguridad Social de cada nómina"> | <img src="capturas/deudas.png" width="200" alt="Capital pendiente y cuota de cada deuda"> | <img src="capturas/companero.png" width="200" alt="Brasa el zorro, con su nivel y sus retos"> |
 
 Las capturas son del ejemplo que trae la app, con datos inventados.
 
